@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 127,
+    "left": 0,
+    "width": 769,
+    "height": 1025,
+    "isRotated": true,
+    "originalWidth": 769,
+    "originalHeight": 1280
+  },
+  "imagePath": "image-targets/Valeria_luminance.jpg",
+  "metadata": null,
+  "name": "Valeria",
+  "resources": {
+    "originalImage": "Valeria_original.jpg",
+    "croppedImage": "Valeria_cropped.jpg",
+    "thumbnailImage": "Valeria_thumbnail.jpg",
+    "luminanceImage": "Valeria_luminance.jpg"
+  },
+  "created": 1785162140329,
+  "updated": 1785162140329
+}
