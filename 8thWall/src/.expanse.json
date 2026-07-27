@@ -123,8 +123,8 @@
       "id": "0c8f2eba-2469-4f97-92a5-4a42a0d719e0",
       "position": [
         0.030403747249788504,
-        0,
-        0.029923756923080358
+        -1.6010346222563328,
+        0.12398637620474617
       ],
       "rotation": [
         0,
@@ -139,7 +139,7 @@
       ],
       "geometry": null,
       "material": null,
-      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "parentId": "f3ec5da9-efe8-49fc-aa5f-44299ad85458",
       "components": {},
       "gltfModel": {
         "src": {
