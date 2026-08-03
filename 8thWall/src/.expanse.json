@@ -45,11 +45,11 @@
       "name": "Camera",
       "position": [
         0,
-        2,
-        3
+        0.8501536274580224,
+        0.6598549551731523
       ],
       "rotation": [
-        0.0004436887233141012,
+        0.00044368872331410124,
         0.9659425615285845,
         -0.25875089860082223,
         0.0016563336561801576
@@ -139,7 +139,7 @@
       ],
       "geometry": null,
       "material": null,
-      "parentId": "f3ec5da9-efe8-49fc-aa5f-44299ad85458",
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
       "components": {},
       "gltfModel": {
         "src": {
@@ -147,10 +147,11 @@
           "asset": "assets/pogoAnim.glb"
         },
         "animationClip": "taunt",
-        "loop": true
+        "loop": true,
+        "paused": false
       },
       "name": "pogoAnim.glb",
-      "order": 6.292979417135019
+      "order": 5.283792446870192
     },
     "2f891d73-a8f1-424d-ae3d-4a2a9194ae36": {
       "id": "2f891d73-a8f1-424d-ae3d-4a2a9194ae36",
@@ -195,7 +196,7 @@
         }
       },
       "name": "Torus",
-      "order": 4.470268470673799
+      "order": 1.739497134049111
     },
     "b509488d-47b3-4bd1-b0af-9e2a1e091e66": {
       "id": "b509488d-47b3-4bd1-b0af-9e2a1e091e66",
@@ -280,7 +281,8 @@
         "justifyContent": "center"
       },
       "name": "Botón",
-      "order": 4.014476867165699
+      "order": 4.014476867165699,
+      "hidden": true
     },
     "d6ca32ca-7c40-471e-b341-d63c343eed28": {
       "id": "d6ca32ca-7c40-471e-b341-d63c343eed28",
