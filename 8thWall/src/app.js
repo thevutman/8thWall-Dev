@@ -1,7 +1,7 @@
 const onxrloaded = () => {
   XR8.XrController.configure({
     imageTargetData: [
-      require('../image-targets/Valeria.json')
+      require('../image-targets/1.json')
     ],
   })
 }

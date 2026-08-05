@@ -44,9 +44,9 @@
       "material": null,
       "name": "Camera",
       "position": [
-        0,
-        0.8501536274580224,
-        0.6598549551731523
+        -0.07423707060962711,
+        0.3955083109417832,
+        1.0910386427441772
       ],
       "rotation": [
         0.00044368872331410124,
@@ -91,40 +91,12 @@
       "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
       "order": 0.6644431107322474
     },
-    "f3ec5da9-efe8-49fc-aa5f-44299ad85458": {
-      "id": "f3ec5da9-efe8-49fc-aa5f-44299ad85458",
-      "position": [
-        0,
-        0,
-        0
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "geometry": null,
-      "material": null,
-      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
-      "components": {},
-      "name": "Valeria",
-      "imageTarget": {
-        "name": "Valeria"
-      },
-      "order": 2.567670947671294
-    },
     "0c8f2eba-2469-4f97-92a5-4a42a0d719e0": {
       "id": "0c8f2eba-2469-4f97-92a5-4a42a0d719e0",
       "position": [
-        0,
-        -0.4928386625961694,
-        0
+        0.26012865149584735,
+        -0.2733274581430234,
+        0.30746481812089665
       ],
       "rotation": [
         0,
@@ -133,14 +105,25 @@
         1
       ],
       "scale": [
-        0.7000000000000001,
-        0.7000000000000084,
-        0.7000000000000084
+        0.4,
+        0.40000000000000485,
+        0.40000000000000485
       ],
       "geometry": null,
       "material": null,
-      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
-      "components": {},
+      "parentId": "68c5ba79-b04e-4629-a422-4f83c14e4a4d",
+      "components": {
+        "ab2fe444-62b4-4cc2-a2cb-d4092e5266b2": {
+          "id": "ab2fe444-62b4-4cc2-a2cb-d4092e5266b2",
+          "name": "Toggle Animation",
+          "parameters": {
+            "target": {
+              "type": "entity",
+              "id": "0c8f2eba-2469-4f97-92a5-4a42a0d719e0"
+            }
+          }
+        }
+      },
       "gltfModel": {
         "src": {
           "type": "asset",
@@ -151,14 +134,14 @@
         "paused": false
       },
       "name": "pogoAnim.glb",
-      "order": 5.283792446870192
+      "order": 9.398743124107575
     },
     "2f891d73-a8f1-424d-ae3d-4a2a9194ae36": {
       "id": "2f891d73-a8f1-424d-ae3d-4a2a9194ae36",
       "position": [
-        -1,
-        1,
-        -0.5
+        0.5,
+        -0.3,
+        0
       ],
       "rotation": [
         0,
@@ -167,9 +150,9 @@
         1
       ],
       "scale": [
-        0.4000000000000001,
-        0.40000000000001135,
-        0.40000000000001135
+        0.1,
+        0.1,
+        0.1
       ],
       "geometry": {
         "type": "torus",
@@ -180,29 +163,30 @@
         "type": "basic",
         "color": "#FFFFFF"
       },
-      "parentId": "f3ec5da9-efe8-49fc-aa5f-44299ad85458",
+      "parentId": "68c5ba79-b04e-4629-a422-4f83c14e4a4d",
       "components": {
         "06e4e9bd-8dc4-4fb8-9812-e0ff15d91cb6": {
           "id": "06e4e9bd-8dc4-4fb8-9812-e0ff15d91cb6",
           "name": "position-animation",
           "parameters": {
             "autoFrom": false,
-            "fromX": 1,
-            "fromZ": 0.7,
-            "toX": -1,
-            "toY": 1,
-            "toZ": -0.5
+            "fromX": -0.5,
+            "fromZ": 0,
+            "toX": 0.5,
+            "toY": -0.3,
+            "toZ": 0,
+            "fromY": 0.3
           }
         }
       },
       "name": "Torus",
-      "order": 1.739497134049111
+      "order": 7.871417138756242
     },
     "b509488d-47b3-4bd1-b0af-9e2a1e091e66": {
       "id": "b509488d-47b3-4bd1-b0af-9e2a1e091e66",
       "position": [
         0,
-        0.04155639040163154,
+        0.24155639040163154,
         -0.032583424393800776
       ],
       "rotation": [
@@ -237,9 +221,9 @@
     "24cc77dc-ae2b-4cc6-82ae-038576f57044": {
       "id": "24cc77dc-ae2b-4cc6-82ae-038576f57044",
       "position": [
-        0.3787470906193661,
-        0.09868135060580802,
-        0.01886566557157765
+        -0.20438419812468578,
+        0,
+        0.5
       ],
       "rotation": [
         0,
@@ -254,7 +238,7 @@
       ],
       "geometry": null,
       "material": null,
-      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "parentId": "68c5ba79-b04e-4629-a422-4f83c14e4a4d",
       "components": {
         "a5035e6e-f4db-47bf-abbc-d244ad370857": {
           "id": "a5035e6e-f4db-47bf-abbc-d244ad370857",
@@ -281,8 +265,8 @@
         "justifyContent": "center"
       },
       "name": "Botón",
-      "order": 4.014476867165699,
-      "hidden": true
+      "order": 6.538124080145346,
+      "hidden": false
     },
     "d6ca32ca-7c40-471e-b341-d63c343eed28": {
       "id": "d6ca32ca-7c40-471e-b341-d63c343eed28",
@@ -349,6 +333,34 @@
         "fontSize": 16
       },
       "order": 1.407904379738175
+    },
+    "68c5ba79-b04e-4629-a422-4f83c14e4a4d": {
+      "id": "68c5ba79-b04e-4629-a422-4f83c14e4a4d",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "1",
+      "imageTarget": {
+        "name": "1"
+      },
+      "order": 9.97965449625825
     }
   },
   "spaces": {
