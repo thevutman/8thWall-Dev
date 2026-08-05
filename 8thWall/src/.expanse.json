@@ -361,6 +361,138 @@
         "name": "1"
       },
       "order": 9.97965449625825
+    },
+    "37f63e90-fd26-43c1-83d9-a5c9a30333aa": {
+      "id": "37f63e90-fd26-43c1-83d9-a5c9a30333aa",
+      "position": [
+        -0.1775594994511572,
+        0.3693898512621001,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        0.10000000000000003,
+        0.10000000000000003,
+        0.10000000000000003
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "68c5ba79-b04e-4629-a422-4f83c14e4a4d",
+      "components": {
+        "d9474f7d-7703-46a0-b6a7-ec0dfaaed8d9": {
+          "id": "d9474f7d-7703-46a0-b6a7-ec0dfaaed8d9",
+          "name": "abrir-link",
+          "parameters": {
+            "link": "https://www.thevutman.github.io/"
+          }
+        }
+      },
+      "ui": {
+        "type": "3d",
+        "width": 100,
+        "height": 100,
+        "image": {
+          "type": "asset",
+          "asset": "assets/prtfolio.png"
+        },
+        "backgroundOpacity": 1,
+        "backgroundSize": "contain"
+      },
+      "name": "Imagen",
+      "order": 10.659719344387964
+    },
+    "01a7b7b4-5ea9-4cd3-9d65-6850df9a3170": {
+      "id": "01a7b7b4-5ea9-4cd3-9d65-6850df9a3170",
+      "position": [
+        -0.26054072147449303,
+        0.36849704957640195,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        0.06,
+        0.06,
+        0.06
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "68c5ba79-b04e-4629-a422-4f83c14e4a4d",
+      "components": {
+        "810b3ff6-358e-4bf5-95e6-16c480fb0077": {
+          "id": "810b3ff6-358e-4bf5-95e6-16c480fb0077",
+          "name": "abrir-link",
+          "parameters": {
+            "link": "https://www.instagram.com/santiago_velascom/"
+          }
+        }
+      },
+      "ui": {
+        "type": "3d",
+        "width": 100,
+        "height": 100,
+        "image": {
+          "type": "asset",
+          "asset": "assets/Instagram.png"
+        },
+        "backgroundOpacity": 1,
+        "backgroundSize": "contain"
+      },
+      "name": "Imagen",
+      "order": 10.920695564668353
+    },
+    "533f287c-9de4-4305-97f4-c1f156b650be": {
+      "id": "533f287c-9de4-4305-97f4-c1f156b650be",
+      "position": [
+        -0.34393926444424705,
+        0.37019639060298354,
+        0.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "68c5ba79-b04e-4629-a422-4f83c14e4a4d",
+      "components": {
+        "a146803c-cbd5-4e6b-b305-e6fea8fa45fd": {
+          "id": "a146803c-cbd5-4e6b-b305-e6fea8fa45fd",
+          "name": "abrir-link",
+          "parameters": {
+            "link": "https://co.linkedin.com/in/santiago-velasco-mosquera"
+          }
+        }
+      },
+      "ui": {
+        "type": "3d",
+        "width": 100,
+        "height": 100,
+        "image": {
+          "type": "asset",
+          "asset": "assets/linkedin.png"
+        },
+        "backgroundOpacity": 1,
+        "backgroundSize": "contain"
+      },
+      "name": "Imagen",
+      "order": 11.18167178494874
     }
   },
   "spaces": {
